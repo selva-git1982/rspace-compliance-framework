@@ -1,4 +1,4 @@
-R-SPACE | ICAIC 2027 reproducibility supplement
+R-SPACE |
 Use Python 3.12 with its standard sqlite3 module. No third-party packages.
 Run these commands from the unzipped directory (Git required for checkout).
 
